@@ -1,0 +1,1120 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?application progid="SMath Solver" version="1.3.0.9126"?>
+<worksheet xmlns="http://smath.info/schemas/worksheet/1.0">
+  <settings ppi="120">
+    <identity>
+      <id>4e465646-a58f-4957-adb3-1543b71e2291</id>
+      <revision>23</revision>
+    </identity>
+    <calculation>
+      <precision>4</precision>
+      <exponentialThreshold>5</exponentialThreshold>
+      <trailingZeros>false</trailingZeros>
+      <significantDigitsMode>false</significantDigitsMode>
+      <mixedNumbers>false</mixedNumbers>
+      <roundingMode>0</roundingMode>
+      <approximateEqualAccuracy>3</approximateEqualAccuracy>
+      <fractions>decimal</fractions>
+    </calculation>
+    <pageModel active="false" viewMode="2" printGrid="false" printAreas="true" simpleEqualsOnly="false" printBackgroundImages="true" hideElementsHighlightings="true">
+      <paper id="9" orientation="Portrait" width="827" height="1169" />
+      <margins left="39" right="39" top="49" bottom="49" />
+      <header alignment="Center" color="#a9a9a9">&amp;[DATE] &amp;[TIME] - &amp;[FILENAME]</header>
+      <footer alignment="Center" color="#a9a9a9">&amp;[PAGENUM] / &amp;[COUNT]</footer>
+      <backgrounds />
+    </pageModel>
+    <dependencies>
+      <assembly name="SMath Core" version="1.73.9126.0" guid="a37cba83-b69c-4c71-9992-55ff666763bd" />
+      <assembly name="MathRegion" version="1.73.9126.0" guid="02f1ab51-215b-466e-a74d-5d8b1cf85e8d" />
+      <assembly name="TextRegion" version="1.73.9126.0" guid="485d28c5-349a-48b6-93be-12a35a1c1e39" />
+    </dependencies>
+  </settings>
+  <regions type="content">
+    <region left="0" top="0" width="364" height="38" color="#000000" fontSize="20">
+      <text lang="eng" fontFamily="Arial" fontSize="20">
+        <content>
+          <p style="font-weight: bold;">Fisa de calcul proiect surse</p>
+        </content>
+      </text>
+    </region>
+    <region left="18" top="63" width="366" height="26" color="#000000" fontSize="12">
+      <text lang="eng" width="366" fontFamily="Arial" fontSize="20">
+        <content>
+          <p style="font-size: 12px; font-weight: bold;">Vt ∈[Vt_min ; Vt_max]</p>
+        </content>
+      </text>
+    </region>
+    <region left="18" top="99" width="110" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Vt_min</e>
+          <e type="operand">13</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="18" top="126" width="130" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Vt_max</e>
+          <e type="operand">16.6</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="18" top="153" width="294" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>Aleg o valoare a lui Vt din acest interval</p>
+        </content>
+      </text>
+    </region>
+    <region left="315" top="153" width="72" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Vt</e>
+          <e type="operand">15</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="18" top="207" width="466" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p style="font-weight: bold;">Puterea de la iesirea stabilizatorului si a convertorului buck</p>
+        </content>
+      </text>
+    </region>
+    <region left="36" top="234" width="265" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>stabilizator cu componente discrete</p>
+        </content>
+      </text>
+    </region>
+    <region left="297" top="234" width="101" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">P1_1</e>
+          <e type="operand">2.4</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="36" top="261" width="221" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>stabilizator cu circuit intergrat</p>
+        </content>
+      </text>
+    </region>
+    <region left="252" top="261" width="101" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">P2_1</e>
+          <e type="operand">0.5</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="36" top="288" width="119" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>convertor buck</p>
+        </content>
+      </text>
+    </region>
+    <region left="153" top="288" width="101" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">P3_1</e>
+          <e type="operand">6.6</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="18" top="324" width="474" height="26" color="#000000" fontSize="12" isBreakable="false">
+      <text lang="eng" width="472" fontFamily="Arial" fontSize="12">
+        <content>
+          <p style="font-weight: bold;">Puterea de la intrarea stabilizatorului si a convertorului buck</p>
+        </content>
+      </text>
+    </region>
+    <region left="36" top="351" width="265" height="26" color="#000000" fontSize="12" isBreakable="false">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>stabilizator cu componente discrete</p>
+        </content>
+      </text>
+    </region>
+    <region left="297" top="351" width="82" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">P1_2</e>
+          <e type="operand">4</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="36" top="378" width="221" height="26" color="#000000" fontSize="12" isBreakable="false">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>stabilizator cu circuit intergrat</p>
+        </content>
+      </text>
+    </region>
+    <region left="252" top="378" width="101" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">P2_2</e>
+          <e type="operand">1.6</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="36" top="405" width="119" height="26" color="#000000" fontSize="12" isBreakable="false">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>convertor buck</p>
+        </content>
+      </text>
+    </region>
+    <region left="153" top="405" width="101" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">P3_2</e>
+          <e type="operand">7.3</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="18" top="450" width="274" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p style="font-weight: bold;">Curentul de la iesirea redresorului</p>
+        </content>
+      </text>
+    </region>
+    <region left="45" top="486" width="114" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>pentru Vt_min</p>
+        </content>
+      </text>
+    </region>
+    <region left="153" top="486" width="110" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">It_1</e>
+          <e type="operand">0.99</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="45" top="513" width="118" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>pentru Vt_max</p>
+        </content>
+      </text>
+    </region>
+    <region left="153" top="513" width="120" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">It_2</e>
+          <e type="operand">0.776</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="342" top="531" width="206" height="47" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">It_general</e>
+          <e type="operand">Vin</e>
+          <e type="operand">Iin</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">Vt</e>
+          <e type="operand">η</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="45" top="540" width="123" height="26" color="#000000" fontSize="12">
+      <text lang="eng" width="123" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>pentru Vt =15V</p>
+        </content>
+      </text>
+    </region>
+    <region left="162" top="540" width="101" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">It</e>
+          <e type="operand">0.865</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="261" top="540" width="93" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>cu formula </p>
+        </content>
+      </text>
+    </region>
+    <region left="549" top="540" width="202" height="26" color="#000000" fontSize="12">
+      <text lang="eng" width="202" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>apoi adunate toate valorile</p>
+        </content>
+      </text>
+    </region>
+    <region left="18" top="594" width="189" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p style="font-weight: bold;">Dimensionare redresor</p>
+        </content>
+      </text>
+    </region>
+    <region left="36" top="630" width="128" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>Dioda D1N4001</p>
+        </content>
+      </text>
+    </region>
+    <region left="171" top="630" width="82" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Vf</e>
+          <e type="operand">0.8</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="36" top="666" width="331" height="49" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Vsec_rms1</e>
+          <e type="operand">Vt_min</e>
+          <e type="operand">Vf</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">+</e>
+          <e type="operand">2</e>
+          <e type="function" args="1">sqrt</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">10.3238</e>
+        </result>
+      </math>
+    </region>
+    <region left="36" top="720" width="331" height="49" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Vsec_rms2</e>
+          <e type="operand">Vt_max</e>
+          <e type="operand">Vf</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">+</e>
+          <e type="operand">2</e>
+          <e type="function" args="1">sqrt</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">12.8693</e>
+        </result>
+      </math>
+    </region>
+    <region left="36" top="783" width="130" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Vsec_rms</e>
+          <e type="operand">12</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="36" top="819" width="310" height="29" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Vsec_max</e>
+          <e type="operand">Vsec_rms</e>
+          <e type="operand">2</e>
+          <e type="function" args="1">sqrt</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">16.9706</e>
+        </result>
+      </math>
+    </region>
+    <region left="36" top="855" width="325" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">VDC_max</e>
+          <e type="operand">Vsec_max</e>
+          <e type="operand">2</e>
+          <e type="operand">Vf</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">-</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">15.3706</e>
+        </result>
+      </math>
+    </region>
+    <region left="36" top="909" width="163" height="26" color="#000000" fontSize="12">
+      <text lang="eng" width="163" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>Riplu si condensator </p>
+        </content>
+      </text>
+    </region>
+    <region left="36" top="945" width="130" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">f_riplu</e>
+          <e type="operand">100</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="36" top="972" width="110" height="27" color="#000000" fontSize="12">
+      <math optimize="2">
+        <input>
+          <e type="operand">V_riplu</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="36" top="999" width="273" height="47" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">C</e>
+          <e type="operand">It</e>
+          <e type="operand">f_riplu</e>
+          <e type="operand">V_riplu</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.0043</e>
+        </result>
+      </math>
+    </region>
+    <region left="315" top="1008" width="73" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">4330</e>
+          <e type="operand" style="unit">μF</e>
+          <e type="operator" args="2">*</e>
+        </input>
+      </math>
+    </region>
+    <region left="36" top="1080" width="344" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">VDC_min</e>
+          <e type="operand">VDC_max</e>
+          <e type="operand">V_riplu</e>
+          <e type="operator" args="2">-</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">13.3706</e>
+        </result>
+      </math>
+    </region>
+    <region left="36" top="1125" width="132" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>Sarcina redresor</p>
+        </content>
+      </text>
+    </region>
+    <region left="36" top="1161" width="155" height="47" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">R0</e>
+          <e type="operand">Vt</e>
+          <e type="operand">It</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">17.341</e>
+        </result>
+      </math>
+    </region>
+    <region left="207" top="1170" width="83" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">17.5</e>
+          <e type="operand" style="unit">ohm</e>
+          <e type="operator" args="2">*</e>
+        </input>
+      </math>
+    </region>
+    <region left="36" top="1215" width="63" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p style="font-weight: bold;">Dioda </p>
+        </content>
+      </text>
+    </region>
+    <region left="36" top="1251" width="249" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">ω</e>
+          <e type="operand">2</e>
+          <e type="operand">π</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">f_riplu</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">628.3185</e>
+        </result>
+      </math>
+    </region>
+    <region left="36" top="1287" width="299" height="29" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">ID_max</e>
+          <e type="operand">It</e>
+          <e type="operand">π</e>
+          <e type="operand">ω</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">C</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">Vt</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="1">sqrt</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">9.7886</e>
+        </result>
+      </math>
+    </region>
+    <region left="36" top="1314" width="194" height="47" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">ID_med</e>
+          <e type="operand">It</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.4325</e>
+        </result>
+      </math>
+    </region>
+    <region left="36" top="1359" width="229" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">VD_max</e>
+          <e type="operand">2</e>
+          <e type="operand">Vsec_rms</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">24</e>
+        </result>
+      </math>
+    </region>
+    <region left="36" top="1413" width="128" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p style="font-weight: bold;">Transforamtor </p>
+        </content>
+      </text>
+    </region>
+    <region left="45" top="1449" width="72" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">k</e>
+          <e type="operand">1.8</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="45" top="1485" width="193" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">I_sec</e>
+          <e type="operand">k</e>
+          <e type="operand">It</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.557</e>
+        </result>
+      </math>
+    </region>
+    <region left="45" top="1521" width="298" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">P_sec</e>
+          <e type="operand">Vsec_rms</e>
+          <e type="operand">I_sec</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">18.684</e>
+        </result>
+      </math>
+    </region>
+    <region left="45" top="1557" width="179" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>Raport de transformare</p>
+        </content>
+      </text>
+    </region>
+    <region left="54" top="1593" width="82" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">N1</e>
+          <e type="operand">324</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="144" top="1593" width="101" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">N2</e>
+          <e type="operand">16.97</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="54" top="1629" width="155" height="47" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">n</e>
+          <e type="operand">N1</e>
+          <e type="operand">N2</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">19.0925</e>
+        </result>
+      </math>
+    </region>
+    <region left="54" top="1674" width="130" height="39" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">n</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">364.5242</e>
+        </result>
+      </math>
+    </region>
+    <region left="45" top="1719" width="49" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>aleg </p>
+        </content>
+      </text>
+    </region>
+    <region left="99" top="1719" width="62" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">L1</e>
+          <e type="operand">4</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="171" top="1719" width="66" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>rezulta </p>
+        </content>
+      </text>
+    </region>
+    <region left="99" top="1746" width="148" height="59" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">L2</e>
+          <e type="operand">L1</e>
+          <e type="operand">n</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.011</e>
+        </result>
+      </math>
+    </region>
+    <region left="54" top="1845" width="323" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>1. Stabilizator liniar cu componente discrete</p>
+        </content>
+      </text>
+    </region>
+    <region left="63" top="1881" width="102" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>Dioda Zener</p>
+        </content>
+      </text>
+    </region>
+    <region left="162" top="1881" width="59" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>la 13V</p>
+        </content>
+      </text>
+    </region>
+    <region left="477" top="1881" width="128" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>Tranzistor NPN </p>
+        </content>
+      </text>
+    </region>
+    <region left="45" top="1908" width="91" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Vz</e>
+          <e type="operand">12.7</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="468" top="1908" width="91" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Vbe</e>
+          <e type="operand">0.7</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="45" top="1935" width="82" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Izt1</e>
+          <e type="operand">5</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="144" top="1935" width="82" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Rz1</e>
+          <e type="operand">30</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="468" top="1935" width="62" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">β</e>
+          <e type="operand">40</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="531" top="1935" width="26" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>la</p>
+        </content>
+      </text>
+    </region>
+    <region left="558" top="1935" width="82" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Ic</e>
+          <e type="operand">150</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="45" top="1962" width="82" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Izt2</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="144" top="1962" width="91" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Rz2</e>
+          <e type="operand">170</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="45" top="1989" width="91" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Is1</e>
+          <e type="operand">200</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="162" top="1989" width="91" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Is2</e>
+          <e type="operand">100</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="45" top="2016" width="219" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Vo_stab1</e>
+          <e type="operand">Vz</e>
+          <e type="operand">Vbe</e>
+          <e type="operator" args="2">-</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">12</e>
+        </result>
+      </math>
+    </region>
+    <region left="45" top="2061" width="271" height="67" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Ri_max</e>
+          <e type="operand">VDC_max</e>
+          <e type="operand">Vz</e>
+          <e type="operator" args="2">-</e>
+          <e type="operand">Izt1</e>
+          <e type="operand">Is2</e>
+          <e type="operand">β</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.359</e>
+        </result>
+      </math>
+    </region>
+    <region left="342" top="2070" width="73" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">360</e>
+          <e type="operand" style="unit">ohm</e>
+          <e type="operator" args="2">*</e>
+        </input>
+      </math>
+    </region>
+    <region left="45" top="2133" width="285" height="67" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Ri_min</e>
+          <e type="operand">VDC_min</e>
+          <e type="operand">Vz</e>
+          <e type="operator" args="2">-</e>
+          <e type="operand">Izt2</e>
+          <e type="operand">Is1</e>
+          <e type="operand">40</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.1141</e>
+        </result>
+      </math>
+    </region>
+    <region left="342" top="2142" width="73" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">114</e>
+          <e type="operand" style="unit">ohm</e>
+          <e type="operator" args="2">*</e>
+        </input>
+      </math>
+    </region>
+    <region left="45" top="2214" width="139" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">V_termica</e>
+          <e type="operand">25</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="45" top="2250" width="261" height="47" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Ro_stab</e>
+          <e type="operand">V_termica</e>
+          <e type="operand">Is1</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.125</e>
+        </result>
+      </math>
+    </region>
+    <region left="45" top="2376" width="275" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>2. Stabilizator liniar cu circuit integrat</p>
+        </content>
+      </text>
+    </region>
+    <region left="54" top="2430" width="212" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>Parametrii pentru proiectare</p>
+        </content>
+      </text>
+    </region>
+    <region left="72" top="2466" width="183" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">V_out_stab</e>
+          <e type="operand">5</e>
+          <e type="operand" style="unit">volt</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="72" top="2493" width="183" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">I_out_stab</e>
+          <e type="operand">100</e>
+          <e type="operand" style="unit">mA</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="72" top="2520" width="110" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">η_stab</e>
+          <e type="operand">30</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="72" top="2547" width="183" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">V_in_stab</e>
+          <e type="operand">15</e>
+          <e type="operand" style="unit">volt</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="63" top="2610" width="159" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>Dimensionare circuit</p>
+        </content>
+      </text>
+    </region>
+    <region left="63" top="2637" width="352" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">P_out</e>
+          <e type="operand">V_out_stab</e>
+          <e type="operand">I_out_stab</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.5</e>
+          <e type="operand" style="unit">W</e>
+          <e type="operator" args="2">*</e>
+        </result>
+      </math>
+    </region>
+    <region left="63" top="2673" width="267" height="47" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">P_in</e>
+          <e type="operand">P_out</e>
+          <e type="operand">η_stab</e>
+          <e type="operator" args="2">/</e>
+          <e type="operand">100</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.6667</e>
+          <e type="operand" style="unit">W</e>
+          <e type="operator" args="2">*</e>
+        </result>
+      </math>
+    </region>
+    <region left="63" top="2727" width="498" height="29" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">P_disipata</e>
+          <e type="operand">V_in_stab</e>
+          <e type="operand">V_out_stab</e>
+          <e type="operator" args="2">-</e>
+          <e type="bracket">(</e>
+          <e type="operand">I_out_stab</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1</e>
+          <e type="operand" style="unit">W</e>
+          <e type="operator" args="2">*</e>
+        </result>
+      </math>
+    </region>
+    <region left="63" top="2763" width="276" height="47" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">R_sarcina</e>
+          <e type="operand">V_out_stab</e>
+          <e type="operand">I_out_stab</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">50</e>
+          <e type="operand" style="unit">Ω</e>
+          <e type="operator" args="2">*</e>
+        </result>
+      </math>
+    </region>
+    <region left="72" top="2817" width="135" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Tjmax</e>
+          <e type="operand">125</e>
+          <e type="operand" style="unit">°C</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="72" top="2844" width="168" height="47" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">R_termica</e>
+          <e type="operand">50</e>
+          <e type="operand" style="unit">°C</e>
+          <e type="operand" style="unit">W</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="72" top="2898" width="51" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>Caz1</p>
+        </content>
+      </text>
+    </region>
+    <region left="72" top="2925" width="125" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">T_amb</e>
+          <e type="operand">25</e>
+          <e type="operand" style="unit">°C</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="72" top="2961" width="284" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>Tj = T_amb + (Pd * R_termica) = 75 C</p>
+        </content>
+      </text>
+    </region>
+    <region left="378" top="2961" width="116" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Tj_1</e>
+          <e type="operand">75</e>
+          <e type="operand" style="unit">°C</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="72" top="3015" width="56" height="26" color="#000000" fontSize="12">
+      <text lang="eng" fontFamily="Arial" fontSize="12">
+        <content>
+          <p>Caz 2</p>
+        </content>
+      </text>
+    </region>
+    <region left="72" top="3042" width="110" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">T_amb2</e>
+          <e type="operand">40</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="72" top="3078" width="116" height="27" color="#000000" fontSize="12">
+      <math>
+        <input>
+          <e type="operand">Tj_2</e>
+          <e type="operand">90</e>
+          <e type="operand" style="unit">°C</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+  </regions>
+</worksheet>
